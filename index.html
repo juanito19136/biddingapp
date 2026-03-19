@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bid App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Bid App</h1>
+        
+        <!-- Bid History Display -->
+        <div class="bid-history-section">
+            <h2>Bid History</h2>
+            <div id="bidHistory" class="bid-history">
+                <p class="empty-message">No bids yet</p>
+            </div>
+        </div>
+
+        <!-- Bidders Section -->
+        <div class="bidders-section">
+            <!-- Bidder 1 -->
+            <div class="bidder-row">
+                <div class="bidder-input-group">
+                    <label for="bidder1Input">Bidder 1</label>
+                    <input 
+                        type="number" 
+                        id="bidder1Input" 
+                        placeholder="Enter bid amount"
+                        step="0.01"
+                        min="0"
+                    >
+                </div>
+                <button id="bidder1Btn" class="btn btn-bid">Place Bid</button>
+            </div>
+
+            <!-- Bidder 2 -->
+            <div class="bidder-row">
+                <div class="bidder-input-group">
+                    <label for="bidder2Input">Bidder 2</label>
+                    <input 
+                        type="number" 
+                        id="bidder2Input" 
+                        placeholder="Enter bid amount"
+                        step="0.01"
+                        min="0"
+                    >
+                </div>
+                <button id="bidder2Btn" class="btn btn-bid">Place Bid</button>
+            </div>
+        </div>
+
+        <!-- Control Button -->
+        <div class="controls-section">
+            <button id="clearBidsBtn" class="btn btn-clear">Clear Bids</button>
+        </div>
+
+        <!-- Highest Bidder Panel -->
+        <div class="highest-bidder-panel">
+            <h2>Highest Bidder</h2>
+            <div id="highestBidderDisplay" class="highest-bidder-info">
+                <p class="bidder-name">-</p>
+                <p class="bid-amount">-</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="biddingapp.js"></script>
+</body>
+</html>
